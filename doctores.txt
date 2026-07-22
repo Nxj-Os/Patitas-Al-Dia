@@ -1,0 +1,8 @@
+00000001|Dr. Juan Perez|999888777|jperez@patitas.com|CMVP-4512|General|Mañana
+00000002|Dra. Maria Gomez|955444333|mgomez@patitas.com|CMVP-7845|Cirugia|Tarde
+7885564|Eduardo Martinez|986542157|Eduardo@gmail.com|4532|Traumatologia|Mañana
+98526341|Yesica Mauricia|986532417|yesi@gmail.com|AF-463|Emergencia|Tarde
+15152423|Octavio Kay|969392914|octavio@gmail.com|AF-5422|Oftalmologia|Noche
+87541245|Karla Perez|998445772|karla@gmail.com|AF-222|Cirugia|Tarde
+85524152|Alexander Machuca|985764122|alexandr@gmail.com|AF-522|Cirugia|Mañana
+74174174|Nilton Guerrero|944422114|nilton@gmail.com|AF-5425|General|Mañana

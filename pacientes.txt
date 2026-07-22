@@ -1,0 +1,6 @@
+75757575|Juan|948426175|Koko|Reptil|5|Monitoreo Post-Operatorio|6 horas|true|2|Dra. Maria Gomez|1782950300771|
+75556626|Jhon|966655584|Kamila|Perro|2|Hospitalizacion / Infecciosos|24 horas|false|4|Dra. Maria Gomez|1784332537758|Internista
+75556626|Nilton |989899898|Girasol|Perro|3|Urgencia / Cirugia|3 horas|false|5|Dra. Maria Gomez|1784333936578|Cirugia
+9865657|Alexander|999888555|Pedrito|Gato|3|Hospitalizacion / Infecciosos|24 horas|false|6|Dr. Juan Perez|1784334448376|Internista
+5444224|Julia|959191912|Pepino|Hamster|5|Tratamiento Antiparasitario|1 hora|false|1|Dr. Juan Perez|1784342470152|Dermatologia
+78945612|Juan |948956237|Opok|Tortuga|10|Hospitalizacion / Infecciosos|24 horas|false|2|Eduardo Martinez|1784560167126|Internista
